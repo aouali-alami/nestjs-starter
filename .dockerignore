@@ -1,0 +1,15 @@
+.git
+.github
+.husky
+.vscode
+node_modules
+dist
+coverage
+test
+docker
+*.md
+.env
+.env.*
+!.env.example
+Dockerfile
+docker-compose*.yml
